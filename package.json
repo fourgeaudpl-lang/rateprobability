@@ -1,0 +1,9 @@
+{
+    "name": "rateprobability-proxy",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Proxy serverless qui lit rateprobability.com et renvoie du JSON propre.",
+    "dependencies": {
+          "cheerio": "^1.0.0"
+    }
+}
